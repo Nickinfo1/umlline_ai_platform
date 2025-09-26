@@ -1,0 +1,83 @@
+.container {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.title {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 2rem;
+}
+
+.conversationsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.conversationCard {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.header h3 {
+  margin: 0;
+  color: #1e293b;
+}
+
+.clientInfo {
+  color: #64748b;
+  font-size: 0.95rem;
+  margin: 0.3rem 0 0;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.duration {
+  font-weight: 600;
+  color: #0d9488;
+}
+
+.transcription,
+.summary,
+.suggestions {
+  margin: 1.2rem 0;
+}
+
+.transcription h4,
+.summary h4,
+.suggestions h4 {
+  margin: 0 0 0.5rem;
+  color: #1e293b;
+  font-size: 1.1rem;
+}
+
+.transcription p,
+.summary p,
+.suggestions p {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.suggestions p {
+  color: #dc2626;
+  font-weight: 500;
+}

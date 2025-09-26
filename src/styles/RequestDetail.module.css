@@ -1,0 +1,123 @@
+/* src/styles/RequestDetail.module.css */
+.container {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.backBtn {
+  background: #f1f5f9;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+  color: #4b5563;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.header h1 {
+  margin: 0;
+  color: #1e293b;
+}
+
+.statusWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-weight: 500;
+}
+
+.statusSelect {
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.infoCard {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.infoCard h3 {
+  margin-top: 0;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.infoCard p {
+  margin: 0.6rem 0;
+  color: #4b5563;
+}
+
+.conversationSection h2 {
+  margin-bottom: 1.5rem;
+  color: #1e293b;
+}
+
+.conversationCard {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.convHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
+  color: #64748b;
+}
+
+.duration {
+  font-weight: 600;
+  color: #0d9488;
+}
+
+.transcription h4,
+.summary h4,
+.suggestions h4 {
+  margin: 1.2rem 0 0.6rem;
+  color: #1e293b;
+}
+
+.transcription p,
+.summary p,
+.suggestions p {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.suggestions p {
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.noConversation {
+  text-align: center;
+  color: #64748b;
+  font-style: italic;
+  padding: 1.5rem;
+  background: #f8fafc;
+  border-radius: 12px;
+}
