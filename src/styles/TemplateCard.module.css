@@ -67,3 +67,22 @@
 .selectBtn:disabled {
   opacity: 0.8;
 }
+
+/* TemplateCard.module.css */
+.editBtn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  transition: background 0.2s;
+}
+
+.editBtn:hover {
+  background: #4338ca;
+}

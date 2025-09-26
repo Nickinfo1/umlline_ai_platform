@@ -7,7 +7,7 @@ import Dashboard from "./pages/Dashboard.jsx";
 import Conversations from "./pages/Conversations.jsx";
 import Requests from "./pages/Requests.jsx";
 import RequestDetail from "./pages/RequestDetail.jsx";
-
+import FlowEditor from "./pages/FlowEditor.jsx";
 export default function App() {
   return (
     <BrowserRouter>
@@ -20,6 +20,7 @@ export default function App() {
           <Route path="/conversations" element={<Conversations />} />
           <Route path="/requests" element={<Requests />} />
           <Route path="/request/:requestId" element={<RequestDetail />} />
+          <Route path="/flow/:templateId" element={<FlowEditor />} />
         </Routes>
       </main>
     </BrowserRouter>

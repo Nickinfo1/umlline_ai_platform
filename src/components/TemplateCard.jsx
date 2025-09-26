@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 import styles from "../styles/TemplateCard.module.css";
 
+import { Link } from "react-router-dom";
 export default function TemplateCard({ template }) {
   const [isConnected, setIsConnected] = useState(false);
 
@@ -28,6 +29,9 @@ export default function TemplateCard({ template }) {
       <div className={styles.icon}>{template.icon}</div>
       <h3 className={styles.title}>{template.title}</h3>
       <p className={styles.description}>{template.description}</p>
+      <Link to={`/flow/${template.id}`} className={styles.editBtn}>
+        Открыть конструктор
+      </Link>
       <button
         className={`${styles.selectBtn} ${isConnected ? styles.connected : ""}`}
         onClick={handleConnect}

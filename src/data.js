@@ -168,3 +168,34 @@ export const mockConversations = [
     suggestions: "Добавить вопрос: 'Как давно проблема?'",
   },
 ];
+
+// Начальная схема для шаблона "Оформление ключей"
+export const initialNodesIntercomKeys = [
+  {
+    id: "1",
+    type: "input",
+    data: { label: "Начало разговора" },
+    position: { x: 250, y: 0 },
+  },
+  {
+    id: "2",
+    data: { label: 'Спросить: "Вам нужен дубликат или новый ключ?"' },
+    position: { x: 250, y: 150 },
+  },
+  {
+    id: "3",
+    data: { label: 'Уточнить: "Укажите номер квартиры"' },
+    position: { x: 250, y: 300 },
+  },
+  {
+    id: "4",
+    data: { label: "Сохранить заявку" },
+    position: { x: 250, y: 450 },
+  },
+];
+
+export const initialEdgesIntercomKeys = [
+  { id: "e1-2", source: "1", target: "2", animated: false },
+  { id: "e2-3", source: "2", target: "3", animated: false },
+  { id: "e3-4", source: "3", target: "4", animated: false },
+];
